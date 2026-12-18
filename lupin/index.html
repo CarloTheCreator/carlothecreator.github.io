@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lupin – Sprachen lernen | Carlo the Creator</title>
+<meta name="description" content="67 Sprachen von A1 bis B2 lernen, mit Weltkarte, Vokabeltrainer und Aussprache-Übungen. Komplett offline.">
+<meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../img/ctc-mark.png">
+<link href="../fonts/fonts.css" rel="stylesheet">
+<link href="../assets/site.css" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>:root{--accent:#8a6cf0;--accent-glow:color-mix(in srgb,#8a6cf0 22%,transparent)}</style>
+<style>
+.app-hero{position:relative;padding:64px 0 24px;overflow-x:clip}
+.app-hero .glow{left:-120px;top:-80px}
+.app-hero .row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.app-icon{width:88px;height:88px;border-radius:22px;box-shadow:0 18px 40px -18px var(--accent);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px) rotate(-2deg)}}
+.kicker{margin:22px 0 6px;font:600 13px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.app-hero h1{margin:0;font:600 clamp(44px,7vw,68px)/1 Inter,sans-serif;letter-spacing:-.045em}
+.app-hero .lead{margin:18px 0 0;font-size:19px;line-height:1.55;color:var(--mute);max-width:40ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.note{margin-top:12px;font-size:13px;color:var(--mute)}
+.phone{justify-self:center;position:relative;width:min(300px,78vw);aspect-ratio:540/1146;border-radius:40px;padding:10px;background:#0d0e10;box-shadow:0 40px 80px -40px rgba(0,0,0,.55),0 0 0 1px var(--line2)}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;border-radius:31px}
+.phone{animation:rise 1s .15s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px) rotate(3deg)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;margin:56px 0 0;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stats div{background:var(--surface);padding:22px 20px}
+.stats b{display:block;font:600 34px/1 Inter,sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stats span{display:block;margin-top:8px;font-size:14px;color:var(--mute)}
+section.blk{margin-top:88px}
+section.blk>h2{margin:0;font:600 clamp(28px,4vw,38px)/1.1 Inter,sans-serif;letter-spacing:-.035em}
+section.blk>p.intro{margin:12px 0 0;color:var(--mute);font-size:17px;max-width:52ch}
+.feats{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:28px}
+.feat{padding:22px;border-radius:16px;background:var(--surface);border:1px solid var(--line);transition:transform .3s,box-shadow .3s,border-color .3s}
+.feat:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:0 16px 36px -22px rgba(0,0,0,.35)}
+.feat .fi{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.feat:hover .fi{transform:scale(1.1) rotate(-6deg)}
+.feat h3{margin:16px 0 6px;font:600 17px/1.3 Inter,sans-serif;letter-spacing:-.01em}
+.feat p{margin:0;color:var(--mute);font-size:15px}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 24px 20px;margin:0 -24px;scrollbar-width:thin}
+.shots figure{flex:none;margin:0;width:230px;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:540/1146;object-fit:cover;border-radius:24px;border:1px solid var(--line2);background:#0d0e10;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.shots figure:hover img{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(0,0,0,.5)}
+.final{margin-top:96px;padding:48px 32px;border-radius:24px;background:var(--surface);border:1px solid var(--line);text-align:center;position:relative;overflow:hidden}
+.final .glow{left:50%;top:-260px;margin-left:-260px}
+.final img{width:64px;height:64px;border-radius:16px}
+.final h2{margin:16px 0 8px;font:600 30px/1.15 Inter,sans-serif;letter-spacing:-.035em}
+.final p{margin:0 auto;color:var(--mute);max-width:44ch}
+.final .actions{justify-content:center}
+.others{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:20px}
+@media (max-width:520px){.top .brand>span:not(.logo){display:none}}
+@media (max-width:760px){.app-hero{padding-top:40px}.app-hero .row{grid-template-columns:1fr;gap:40px}.phone{width:min(260px,72vw)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../"><span class="logo sm" aria-hidden="true"><i class="c"></i><i class="s"></i></span><span>Carlo the Creator</span></a>
+<nav aria-label="Apps"><a href="../lupin/" aria-current="page">Lupin</a><a href="../voyage/">Voyage</a><a href="../lilium/">Lilium</a></nav>
+</div></header>
+<main>
+<section class="app-hero"><div class="glow" aria-hidden="true"></div><div class="wrap"><div class="row">
+<div>
+<img class="app-icon in-1" src="../img/lupin.webp" alt="" width="88" height="88">
+<p class="kicker in-1">Sprachen lernen</p>
+<h1 class="in-2">Lupin</h1>
+<p class="lead in-3">67 Sprachen von A1 bis B2 lernen, mit Weltkarte, Vokabeltrainer und Aussprache-Übungen. Komplett offline.</p>
+<div class="actions in-4"><a class="btn" href="https://play.google.com/store/apps/details?id=io.github.carlothecreator.lupin" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span class="lbl"><small>Jetzt bei</small>Google Play</span></a><a class="btn ghost" href="#funktionen">Funktionen ansehen</a></div>
+<p class="note in-4">Kostenlos · Kein Konto · Keine Werbung</p>
+</div>
+<div class="phone"><img src="../img/shots/lupin-1.webp" alt="Lupin auf dem Handy" width="540" height="1146"></div>
+</div>
+<div class="stats"><div class="rv" style="--d:0.00s"><b data-count="67" data-suffix="">67</b><span>Kurssprachen</span></div><div class="rv" style="--d:0.06s"><b data-count="900" data-suffix="+">900+</b><span>Lektionen</span></div><div class="rv" style="--d:0.12s"><b data-count="7800" data-suffix="">7.800</b><span>Vokabeln</span></div><div class="rv" style="--d:0.18s"><b data-count="15000" data-suffix="+">15.000+</b><span>Übungen</span></div></div>
+</div></section>
+
+<div class="wrap">
+<section class="blk" id="funktionen">
+<h2 class="rv">Was Lupin kann</h2>
+<div class="feats"><article class="feat rv" style="--d:0.00s"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13M15 6.5v13"/></svg></div><h3>Die Welt entdecken</h3><p>Tippe auf ein Land der Weltkarte, sieh, welche Sprachen dort gesprochen werden, und starte den passenden Kurs. Infos zu 197 Ländern und 235 Sprachen.</p></article><article class="feat rv" style="--d:0.05s"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg></div><h3>Lernpfade mit System</h3><p>Lektionen mit Erklärung, neuen Wörtern, Dialog, Übungen und Abschlusstest. Dazu Lesetexte, Grammatik und Schrift-Lektionen für Arabisch, Russisch, Chinesisch, Japanisch und Koreanisch.</p></article><article class="feat rv" style="--d:0.10s"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="13" rx="2"/><path d="M7 4h12a2 2 0 0 1 2 2v11"/></svg></div><h3>Vokabeltrainer</h3><p>Wiederholung im richtigen Abstand (Spaced Repetition). Kleine Tippfehler werden akzeptiert, eigene Vokabeln kannst du hinzufügen.</p></article><article class="feat rv" style="--d:0.00s"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>Aussprache</h3><p>Wörter normal oder langsam anhören, mit Lautschrift. Beim Nachsprechen prüft die Offline-Spracherkennung deines Handys deine Aussprache.</p></article><article class="feat rv" style="--d:0.05s"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Fortschritt im Blick</h3><p>Tagesziel, Lernserie, Lernkalender, 30-Tage-Verlauf und dein Niveau je Sprache.</p></article><article class="feat rv" style="--d:0.10s"><div class="fi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>Offline und privat</h3><p>Funktioniert ohne Internet, auch die Weltkarte. Kein Konto, keine Werbung, kein Tracking.</p></article></div>
+</section>
+
+<section class="blk">
+<h2 class="rv">Einblicke</h2>
+<p class="intro rv">So sieht Lupin auf dem Handy aus. Zum Weiterblättern seitlich wischen.</p>
+<div class="shots"><figure class="rv" style="--d:0.00s"><img src="../img/shots/lupin-1.webp" alt="Screenshot 1 von Lupin" width="540" height="1146" loading="lazy"></figure><figure class="rv" style="--d:0.06s"><img src="../img/shots/lupin-2.webp" alt="Screenshot 2 von Lupin" width="540" height="1146" loading="lazy"></figure><figure class="rv" style="--d:0.12s"><img src="../img/shots/lupin-3.webp" alt="Screenshot 3 von Lupin" width="540" height="1146" loading="lazy"></figure><figure class="rv" style="--d:0.18s"><img src="../img/shots/lupin-4.webp" alt="Screenshot 4 von Lupin" width="540" height="1146" loading="lazy"></figure></div>
+</section>
+
+<section class="final rv"><div class="glow" aria-hidden="true"></div>
+<img src="../img/lupin.webp" alt="" width="64" height="64">
+<h2>Lupin kostenlos holen</h2>
+<p>Für Android, ohne Konto und ohne Werbung. <a href="datenschutz/" style="text-decoration:underline;text-underline-offset:3px">Datenschutzerklärung</a></p>
+<div class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=io.github.carlothecreator.lupin" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span class="lbl"><small>Jetzt bei</small>Google Play</span></a></div>
+</section>
+
+<h2 class="label rv">Weitere Apps</h2>
+<div class="others"><a class="card" href="../voyage/"><img class="ic" src="../img/voyage.webp" alt="" width="52" height="52"><div class="t"><b>Voyage</b><span>Reisen planen, Schritt für Schritt.</span></div><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a class="card" href="../lilium/"><img class="ic" src="../img/lilium.webp" alt="" width="52" height="52"><div class="t"><b>Lilium</b><span>Kontoauszüge auswerten, Finanzen im Blick.</span></div><svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+<span>© 2026 CarloTheCreator – Developer Studio</span>
+<nav><a href="../#impressum">Impressum</a><a href="../#datenschutz">Datenschutz</a></nav>
+</div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
