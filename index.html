@@ -4,50 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carlo the Creator – Developer Studio</title>
-<meta name="claude:search" content="Website von Carlo the Creator, einem kleinen Android-App-Studio. Schlichtes, helles Design mit Schriftzug, App-Liste (Lupin, Voyage, Lilium), Play-Store-Link, Kontakt, Impressum und Datenschutz.">
 <meta name="description" content="Carlo the Creator – Developer Studio. Kleine Android-Apps, sorgfältig gebaut. Kostenlos im Play Store.">
 <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/ctc-mark.png">
 <link href="fonts/fonts.css" rel="stylesheet">
+<link href="assets/site.css" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="claude:search" content="Website von Carlo the Creator, einem kleinen Android-App-Studio. Schlichtes, helles Design mit animiertem C-Logo mit Sternen, App-Liste (Lupin, Voyage, Lilium) mit eigenen App-Seiten, Kontakt, Impressum und Datenschutz.">
 <style>
-:root{--bg:#fafaf8;--surface:#fff;--ink:#16181d;--mute:#5f6672;--line:#e4e4df;--line2:#d3d3cc;--soft:#f1f1ed}
-@media (prefers-color-scheme:dark){:root{--bg:#111214;--surface:#18191c;--ink:#ecedef;--mute:#9a9ea7;--line:#26282c;--line2:#34373c;--soft:#1f2124}}
-*{box-sizing:border-box;min-width:0}
-html{color-scheme:light dark}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-@keyframes up{from{opacity:0;transform:translateY(8px)}}
-main{max-width:560px;margin:0 auto;padding:64px 24px 40px;animation:up .5s ease-out both}
-header{padding-bottom:36px;border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:14px}
-.logo{flex:none;width:48px;height:48px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:600 20px/1 Inter,sans-serif;letter-spacing:-.04em}
-h1{margin:0;font:600 30px/1.1 Inter,sans-serif;letter-spacing:-.035em}
-.sub{display:block;margin-top:5px;font:500 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
-.tag{margin:24px 0 0;color:var(--mute);font-size:17px;max-width:40ch}
-.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:16px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+main.home{position:relative;padding:72px 0 0}
+.hero .brand{display:flex;align-items:center;gap:16px}
+.hero .logo{width:64px;height:64px;border-radius:17px}
+.hero h1{margin:0;font:600 34px/1.05 Inter,sans-serif;letter-spacing:-.04em}
+.hero .sub{display:block;margin-top:7px;font:500 12px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.hero .tag{margin:28px 0 0;font-size:19px;line-height:1.5;color:var(--mute);max-width:36ch}
+.hero .tag b{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
 .facts li{display:flex;align-items:center;gap:7px}
 .facts li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--line2)}
-h2{margin:40px 0 12px;font:600 13px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-.list{display:grid;gap:10px}
-.card{display:flex;align-items:center;gap:16px;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);transition:border-color .2s,box-shadow .2s,transform .2s}
-.card:hover,.card:focus-visible{border-color:var(--line2);box-shadow:0 6px 20px -12px rgba(0,0,0,.25);transform:translateY(-1px);outline:none}
-.card:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.card .ic{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--soft);color:var(--ink)}
-.card img.ic{object-fit:cover}
-.card .t{flex:1}
-.card b{display:block;font-weight:600;font-size:16px;letter-spacing:-.01em}
-.card span{display:block;color:var(--mute);font-size:14px}
-.card .go{flex:none;color:var(--mute);transition:transform .2s}
-.card:hover .go{transform:translateX(2px);color:var(--ink)}
-.cta{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;padding:15px;border-radius:12px;font-weight:600;background:var(--ink);color:var(--bg);transition:opacity .2s}
-.cta:hover{opacity:.88}
-.cta:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;color:var(--mute);font-size:13px}
-footer nav{display:flex;gap:18px}
-footer button{font:inherit;color:var(--mute);background:none;border:0;padding:6px 0;cursor:pointer}
-footer button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-footer small{font-size:13px;padding:6px 0}
+.home .cta-row{margin-top:14px}.home .cta-row .btn{width:100%}
 dialog{max-width:min(92vw,520px);max-height:86vh;overflow:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);padding:28px}
+dialog[open]{animation:pop .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}}
 dialog::backdrop{background:rgba(10,10,12,.45);backdrop-filter:blur(3px)}
 dialog h3{margin:0 0 14px;font:600 20px/1.2 Inter,sans-serif;letter-spacing:-.02em}
 dialog p{margin:0 0 12px;color:var(--mute);font-size:15px}
@@ -55,63 +34,58 @@ dialog h4{margin:20px 0 6px;font:600 15px/1.3 Inter,sans-serif}
 dialog p.s{font-size:12px}
 dialog a{color:var(--ink);text-underline-offset:2px}
 dialog .x{float:right;margin:-12px -12px 0 0;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:20px;cursor:pointer}
-@media (max-width:420px){main{padding-top:44px}h1{font-size:26px}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-<header>
-<div class="brand">
-<span class="logo" aria-hidden="true">CtC</span>
-<div><h1>Carlo the Creator</h1><span class="sub">Developer Studio</span></div>
-</div>
-<p class="tag">Kleine Android-Apps, sorgfältig gebaut. Alle kostenlos im Play Store.</p>
-<ul class="facts"><li>Android</li><li>Kostenlos</li><li>Ohne Werbung und Tracking</li><li>Aus Lüneburg</li></ul>
+<main class="home">
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="wrap narrow">
+<header class="hero">
+<div class="brand in-1"><span class="logo" aria-hidden="true"><i class="c"></i><i class="s"></i></span>
+<div><h1>Carlo the Creator</h1><span class="sub">Developer Studio</span></div></div>
+<p class="tag in-2">Kleine Android-Apps, <b>sorgfältig gebaut</b>. Alle kostenlos im Play Store.</p>
+<ul class="facts in-3"><li>Android</li><li>Kostenlos</li><li>Ohne Werbung und Tracking</li><li>Aus Lüneburg</li></ul>
 </header>
 
-<h2>Apps</h2>
+<h2 class="label in-4">Apps</h2>
 <div class="list">
-<a class="card" href="https://play.google.com/store/search?q=Lupin%20CarloTheCreator&c=apps" target="_blank" rel="noopener">
+<a class="card rv" style="--d:0.00s" href="lupin/">
 <img class="ic" src="img/lupin.webp" alt="" width="52" height="52">
 <div class="t"><b>Lupin</b><span>Sprachen lernen und dabei die Welt entdecken.</span></div>
 <svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
-<a class="card" href="https://play.google.com/store/search?q=Voyage%20CarloTheCreator&c=apps" target="_blank" rel="noopener">
+<a class="card rv" style="--d:0.05s" href="voyage/">
 <img class="ic" src="img/voyage.webp" alt="" width="52" height="52">
 <div class="t"><b>Voyage</b><span>Reisen planen, Schritt für Schritt.</span></div>
 <svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
-<a class="card" href="https://play.google.com/store/search?q=Lilium%20CarloTheCreator&c=apps" target="_blank" rel="noopener">
+<a class="card rv" style="--d:0.10s" href="lilium/">
 <img class="ic" src="img/lilium.webp" alt="" width="52" height="52">
 <div class="t"><b>Lilium</b><span>Kontoauszüge auswerten, Finanzen im Blick.</span></div>
 <svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
 </div>
-<a class="cta" href="https://play.google.com/store/search?q=CarloTheCreator&c=apps" target="_blank" rel="noopener">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>
-Alle Apps im Play Store
-</a>
+<div class="cta-row rv"><a class="btn" href="https://play.google.com/store/search?q=CarloTheCreator&amp;c=apps" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Alle Apps im Play Store</a></div>
 
-<h2>Kontakt</h2>
+<h2 class="label rv">Kontakt</h2>
 <div class="list">
-<a class="card" href="mailto:contact.carlothecreator@gmail.com">
+<a class="card rv" href="mailto:contact.carlothecreator@gmail.com">
 <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
 <div class="t"><b>Kontakt &amp; Ideen</b><span>contact.carlothecreator@gmail.com</span></div>
 <svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
-<a class="card" href="mailto:support.carlothecreator@gmail.com">
+<a class="card rv" style="--d:.05s" href="mailto:support.carlothecreator@gmail.com">
 <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17h.01"/></svg></span>
 <div class="t"><b>Hilfe bei einer App</b><span>support.carlothecreator@gmail.com</span></div>
 <svg class="go" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
 </div>
-
-<footer>
-<small>© 2026 CarloTheCreator – Developer Studio</small>
-<nav><button type="button" id="imp-open">Impressum</button><button type="button" id="ds-open">Datenschutz</button></nav>
-</footer>
+</div>
 </main>
+<footer class="site"><div class="wrap narrow">
+<span>© 2026 CarloTheCreator – Developer Studio</span>
+<nav><button type="button" id="imp-open">Impressum</button><button type="button" id="ds-open">Datenschutz</button></nav>
+</div></footer>
 
 <dialog id="imp" aria-labelledby="imp-t">
 <button class="x" type="button" id="imp-close" aria-label="Schließen">×</button>
@@ -150,5 +124,6 @@ if(hash&&location.hash==='#'+hash)d.showModal();};
 dlg('imp','imp-open','impressum');dlg('ds','ds-open','datenschutz');
 }
 </script>
+<script src="assets/site.js"></script>
 </body>
 </html>
